@@ -1,0 +1,19 @@
+{
+  "name": "luxury-backend",
+  "version": "1.0.0",
+  "description": "Simple Express backend for the luxury house website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6",
+    "@supabase/supabase-js": "^2.36.0"
+  },
+  "netlify": {
+    "functions": "netlify/functions"
+  }
+}
